@@ -1,0 +1,8 @@
+text,true_label,predicted_label
+ in flight meal oakland to philadelphia saturday,atis_flight,other
+ what is the transportation time from the airport to boston,atis_ground_service,atis_flight_time
+ please give me a list of all the flights between dallas and baltimore and their cost,atis_flight#atis_airfare,atis_flight
+ and how can i get to the boston airport from downtown boston,atis_ground_service,atis_flight
+ what ground transportation is available from the pittsburgh airport to downtown and how much does it cost,other,atis_ground_service
+ where is mco,atis_city,atis_abbreviation
+ what does flight code us mean,atis_flight,atis_abbreviation

@@ -1,0 +1,748 @@
+intent,text,intent_mapped,label_id
+atis_airfare, what is the cheapest fare from washington to san francisco leaving on september thirtieth,atis_airfare,2
+atis_airfare, show me all first class fares from new york to miami leaving on a tuesday,atis_airfare,2
+atis_flight, all flights from denver to philadelphia,atis_flight,8
+atis_ground_service, what ground transportation is available in boston,atis_ground_service,13
+atis_ground_service, i would like information on ground transportation in the city of atlanta from airport to downtown,atis_ground_service,13
+atis_flight, i would like a flight between boston and atlanta on any day at one in the afternoon,atis_flight,8
+atis_flight, show flights from denver to oakland arriving between 12 and 1 o'clock,atis_flight,8
+atis_flight, how can i get from indianapolis to montreal in the evening,atis_flight,8
+atis_flight, list the flights from san francisco to philadelphia on american airlines,atis_flight,8
+atis_ground_fare, how much does it cost to get downtown from the atlanta airport by limousine,atis_ground_fare,12
+atis_flight, i want to travel from atlanta to baltimore early in the morning first flight,atis_flight,8
+atis_flight, show me flights from denver to philadelphia arriving after 2100,atis_flight,8
+atis_flight, i'd like a nonstop flight from atlanta to baltimore that gets in around 7 pm,atis_flight,8
+atis_airfare, show me the cheapest round trip fares from san francisco to salt lake city,atis_airfare,2
+atis_flight, list all united flights from boston to san francisco,atis_flight,8
+atis_flight, list flights leaving dallas on saturday and arriving in san francisco before 4 pm,atis_flight,8
+atis_flight, show me the flights from boston to san francisco that stop in dallas,atis_flight,8
+atis_flight, i would like to see the flights from denver to philadelphia please,atis_flight,8
+atis_flight, i'd like a flight tomorrow from san diego to toronto,atis_flight,8
+atis_flight, i live in denver and i'd like to make a trip to atlanta,atis_flight,8
+atis_ground_service, ground san francisco,atis_ground_service,13
+atis_flight, show me all flights from boston to denver which arrive in denver wednesday before noon,atis_flight,8
+atis_flight, list nonstop flights from los angeles to pittsburgh which arrive on monday after 5 pm,atis_flight,8
+atis_flight, what flights go from boston to san francisco with a stop in dallas,atis_flight,8
+atis_ground_service, can you tell me about ground transportation between the dallas airport and downtown dallas,atis_ground_service,13
+atis_flight, how about arrivals for american in atlanta,atis_flight,8
+atis_flight, show me all the flights from denver to las vegas,atis_flight,8
+atis_flight, please list the cheapest flight from dallas to baltimore arriving on may seventh,atis_flight,8
+atis_flight, list the nonstop flights on wednesday june second from miami to baltimore arriving in baltimore between 1115 am and 1245 pm,atis_flight,8
+atis_flight, show me all the flights leaving baltimore,atis_flight,8
+atis_flight, tell me about flights from charlotte to atlanta next tuesday,atis_flight,8
+atis_flight, i need flight information between atlanta and boston,atis_flight,8
+atis_flight, what is the cheapest flight from long beach to memphis,atis_flight,8
+atis_abbreviation, what does fn under fare code mean,atis_abbreviation,0
+atis_flight, i need a flight from charlotte to newark leaving today evening,atis_flight,8
+atis_flight, do you have a flight from charlotte to atlanta next tuesday,atis_flight,8
+atis_flight, show me all the flights from boston to denver that serve lunch,atis_flight,8
+atis_flight, what are the flights from boston to san francisco,atis_flight,8
+atis_flight, i need a return flight from philadelphia to boston,atis_flight,8
+atis_flight, what are the flights from atlanta to boston in the afternoon,atis_flight,8
+atis_flight, show me the least expensive flight from miami to cleveland on sunday after noon,atis_flight,8
+atis_flight, leaving washington going to san francisco the latest flight,atis_flight,8
+atis_flight, please list the flights from kansas city to denver,atis_flight,8
+atis_flight, what are the flights from baltimore to dallas on sunday night,atis_flight,8
+atis_flight, is there an american airlines flight in the evening from dallas to san francisco,atis_flight,8
+atis_flight, show me the flights into love field,atis_flight,8
+atis_ground_fare, what is the cost of the air taxi operation at philadelphia international airport,atis_ground_fare,12
+atis_flight, okay show me all the flights to baltimore,atis_flight,8
+atis_flight, show me the morning flights from boston to philadelphia,atis_flight,8
+atis_flight, flights from denver to pittsburgh on thursday,atis_flight,8
+atis_flight, where does canadian airlines international fly,atis_flight,8
+atis_flight_time, please list the flight times from pittsburgh to newark,atis_flight_time,11
+atis_flight, i need to catch an evening flight from boston to philadelphia on august first,atis_flight,8
+atis_flight, pittsburgh to boston saturday,atis_flight,8
+atis_flight, pittsburgh to baltimore please on january one,atis_flight,8
+atis_flight, give me all the flights from memphis to charlotte,atis_flight,8
+atis_airline, which airline serves denver pittsburgh and atlanta,atis_airline,3
+atis_airfare, how much is a round trip first class fare between boston and washington,atis_airfare,2
+atis_flight, in flight meal oakland to philadelphia saturday,atis_flight,8
+atis_abbreviation, what does code qw mean,atis_abbreviation,0
+atis_flight, american flights from cincinnati to houston,atis_flight,8
+atis_flight, what nonstop flights between boston and washington arrive after 5 o'clock pm,atis_flight,8
+atis_ground_service, what kind of ground transportation is available in atlanta,atis_ground_service,13
+atis_flight, list flights from atlanta to boston on wednesday afternoon,atis_flight,8
+atis_flight, i'd like a flight tomorrow late from nashville to houston with dinner please,atis_flight,8
+atis_flight, which united airlines flights go through denver,atis_flight,8
+atis_flight, denver to philadelphia monday,atis_flight,8
+atis_flight, i need a flight from cincinnati to san jose leaving after 6 in the evening,atis_flight,8
+atis_flight, i need a flight from pittsburgh to los angeles thursday evening,atis_flight,8
+atis_flight, all flights from pittsburgh to dallas round trip after 12 pm less than 100,atis_flight,8
+atis_flight, show me the flights before 11 am on august second from boston to denver on delta,atis_flight,8
+atis_airfare, how much is the cheapest flight from denver to pittsburgh with a stop in atlanta,atis_airfare,2
+atis_flight, what flights go from seattle to boston via minneapolis,atis_flight,8
+atis_airfare, i am looking to get one air fare from baltimore to san francisco on a 747 leaving august twenty seventh,atis_airfare,2
+atis_flight, pittsburgh to denver,atis_flight,8
+atis_flight, i would like to book an early morning flight from tampa florida to charlotte north carolina on april sixth,atis_flight,8
+atis_flight, show me the flights available from atlanta to baltimore leaving atlanta in the morning,atis_flight,8
+atis_flight, what is the cheapest round trip flight from denver to atlanta,atis_flight,8
+atis_ground_service, ground transportation dallas,atis_ground_service,13
+atis_flight, show me all flights from kansas city to chicago on june sixteenth arriving around 7 o'clock in the evening,atis_flight,8
+atis_flight_time, please list the flight times from pittsburgh to newark,atis_flight_time,11
+atis_flight, philadelphia to dallas arriving before 1 in the afternoon,atis_flight,8
+atis_flight, show me all flights from phoenix to milwaukee on american airlines on wednesday,atis_flight,8
+atis_airline, what airlines fly from boston to san francisco,atis_airline,3
+atis_city, what cities does continental service,atis_city,6
+atis_abbreviation, what is fare code h,atis_abbreviation,0
+atis_flight, i would like to know some information on flights leaving philadelphia arriving in pittsburgh in the afternoon,atis_flight,8
+atis_flight_no, may i have a listing of flight numbers from columbus ohio to minneapolis minnesota on monday,atis_flight_no,10
+atis_flight, show nonstop flights from new york to miami on a tuesday which cost less than 466 dollars one way,atis_flight,8
+atis_ground_service, rental car in baltimore,atis_ground_service,13
+atis_flight, show me the flights from love field to all other airports,atis_flight,8
+atis_flight, i'd like to find a flight from charlotte to las vegas and make a stop in st. louis,atis_flight,8
+atis_abbreviation, what does lax stand for,atis_abbreviation,0
+atis_airfare, show me round trip first class tickets from new york to miami,atis_airfare,2
+atis_flight, does twa have a flight from indianapolis to houston arriving at 11 am,atis_flight,8
+atis_flight, what are the classes of service on lufthansa,atis_flight,8
+atis_flight, i want to fly from milwaukee to orlando,atis_flight,8
+atis_flight, all flights from boston to washington dc on november eleventh,atis_flight,8
+atis_flight, give me a flight from tampa to charlotte on sunday,atis_flight,8
+atis_flight, are there any flights from boston to san francisco which stop in washington dc,atis_flight,8
+atis_flight, what are the flights from tacoma to san jose on wednesday the nineteenth,atis_flight,8
+atis_ground_service, what is the transportation time from the airport to boston,atis_ground_service,13
+atis_ground_service, i need information on ground transportation from the airport in atlanta,atis_ground_service,13
+atis_flight, what is the earliest flight in the morning leaving boston for baltimore,atis_flight,8
+atis_airline, what airlines flies out of atlanta,atis_airline,3
+atis_airfare, how much does a first class round trip ticket from cleveland to miami on us air cost,atis_airfare,2
+atis_flight, give me all nonstops from new york to vegas that arrive on a sunday,atis_flight,8
+atis_flight, what flights do you have from newark new jersey to ontario california that connect in phoenix,atis_flight,8
+atis_abbreviation, what does fare code qo mean,atis_abbreviation,0
+atis_flight, show departures and arrivals in atlanta for american airlines,atis_flight,8
+atis_abbreviation, what does us mean,atis_abbreviation,0
+atis_flight, i would like a flight leaving from washington to boston at 110 pm on august twentieth,atis_flight,8
+atis_flight, on august thirtieth please schedule me on a flight from denver to san francisco early in the morning,atis_flight,8
+atis_flight, yes i'm looking for a flight between oakland and boston with a stopover in dallas fort worth do you have one of those,atis_flight,8
+atis_flight, list the nonstop flights from miami to washington dc,atis_flight,8
+atis_flight, all flights from san francisco to boston leaving before noon,atis_flight,8
+atis_flight, how can i go from the san francisco airport to downtown san francisco,atis_flight,8
+atis_airport, what airport in new york is closest to downtown,atis_airport,4
+atis_flight, what's the earliest flight from dallas to houston,atis_flight,8
+atis_abbreviation, what is sa,atis_abbreviation,0
+atis_flight, show me the flights on delta or twa which go through atlanta,atis_flight,8
+atis_flight, what northwest flights stop in denver,atis_flight,8
+atis_flight, i would like to fly from boston to denver early in the morning,atis_flight,8
+atis_airline, is there an airline that services boston dc and dallas,atis_airline,3
+atis_flight, also show me all flights from oakland to denver,atis_flight,8
+atis_flight, show me the flights to and from love field,atis_flight,8
+atis_capacity, how many people fit on a 72s airplane,atis_capacity,5
+atis_flight, does delta airlines fly from boston to washington dc,atis_flight,8
+atis_flight, i would like a flight from philadelphia to dallas,atis_flight,8
+atis_flight, do you have an american airlines flight from denver to san francisco in the early morning,atis_flight,8
+atis_flight, please show me flights from pittsburgh to atlanta on wednesday morning serving breakfast,atis_flight,8
+atis_flight, do all the flights to oakland land at the same place,atis_flight,8
+atis_flight, could you please find me the earliest flight from boston to oakland,atis_flight,8
+atis_airfare, how much does flight ua 297 from denver to san francisco cost,atis_airfare,2
+atis_flight, give me flights from pittsburgh to baltimore,atis_flight,8
+atis_flight, i need a flight from newark to los angeles leaving tomorrow evening,atis_flight,8
+atis_flight, what is the cheapest flight from denver to pittsburgh on july twenty sixth,atis_flight,8
+atis_flight, i need to fly from baltimore to dallas on tuesday evening,atis_flight,8
+atis_airline, what airline is ea,atis_airline,3
+atis_flight, i would like an evening flight from pittsburgh to los angeles on june third,atis_flight,8
+atis_flight, give me the cheapest round trip flight from dallas to baltimore,atis_flight,8
+atis_flight, what flights are there from new york city to las vegas,atis_flight,8
+atis_flight, i'd like a united airlines flight on wednesday from san francisco to boston,atis_flight,8
+atis_flight, show me the cheapest flights from san francisco to boston,atis_flight,8
+atis_flight_no, which is the flight number for the us air flight from philadelphia to boston is it 279 or is it 137338,atis_flight_no,10
+atis_ground_service, could you tell me about ground transportation arrangements from the dallas airport to downtown dallas,atis_ground_service,13
+atis_flight, how can i get from boston to atlanta and back in the same day and have the most hours on the ground in atlanta,atis_flight,8
+atis_flight, what flights are there from dallas to pittsburgh on monday morning,atis_flight,8
+atis_flight, can you give me the latest flight from atlanta to denver on july seventh,atis_flight,8
+atis_airfare, i would like to know the first class fare on a flight from baltimore to denver,atis_airfare,2
+atis_airport, what's the name of the denver airport,atis_airport,4
+atis_flight, please give me the flights from denver to pittsburgh which leave in the morning on july second,atis_flight,8
+atis_flight, please list all flights from baltimore to atlanta,atis_flight,8
+atis_flight, flights from nashville to seattle,atis_flight,8
+atis_flight, what flights from detroit to st. petersburg,atis_flight,8
+atis_airline, what airline is ea the abbreviation for,atis_airline,3
+atis_flight, i need to fly from washington to san francisco but i'd like to stop over at dallas can you tell me a schedule of flights that will do that,atis_flight,8
+atis_flight, show me the cheapest flight on june fourteenth arriving in baltimore starting from dallas,atis_flight,8
+atis_flight, what flights are available between baltimore and boston on august twelfth,atis_flight,8
+atis_airfare, how much does it cost to fly on delta from dallas to baltimore,atis_airfare,2
+atis_airline, which airlines fly between boston and pittsburgh,atis_airline,3
+atis_flight, please list all flights from dallas to pittsburgh on july fourth 1991,atis_flight,8
+atis_flight, give me the american airlines flights from phoenix to milwaukee on wednesday,atis_flight,8
+atis_flight, yes i would like to find what flights are available from atlanta to boston on the morning of july seventh,atis_flight,8
+atis_flight, list the three earliest flights from atlanta to philadelphia on wednesday,atis_flight,8
+atis_quantity, how many flights does american airlines have from boston to atlanta,atis_quantity,14
+atis_aircraft, what type of aircraft is used on the first flight from philadelphia to dallas in the morning,atis_aircraft,1
+atis_flight, i would like one flight from kansas city to st. paul arriving around dinnertime 6 pm,atis_flight,8
+atis_flight, what do you have on monday from dallas fort worth to oakland california,atis_flight,8
+atis_ground_service, show me ground transportation for dallas,atis_ground_service,13
+atis_flight, i would like a us air flight from toronto to san diego with a stopover in denver please,atis_flight,8
+atis_flight, list all flights leaving denver arriving in seattle on saturday that depart after 1230 pm,atis_flight,8
+atis_airfare, show me economy fares from dallas to baltimore,atis_airfare,2
+atis_flight, list all flights going from boston to atlanta before 7 am on thursday,atis_flight,8
+atis_flight, flights from pittsburgh to baltimore between 10 am and 2 pm,atis_flight,8
+atis_airfare, what is the lowest cost fare that delta has between boston and san francisco,atis_airfare,2
+atis_flight, what's the cheapest flight from dallas to baltimore on december seventeenth,atis_flight,8
+atis_flight, flights from nashville to seattle,atis_flight,8
+atis_flight, what flights are there from atlanta to washington early on thursday mornings,atis_flight,8
+atis_distance, tell me distance from orlando airport to the city,atis_distance,7
+atis_flight, i need to go from philadelphia to dallas,atis_flight,8
+atis_ground_service, what kind of ground transportation is there in denver,atis_ground_service,13
+atis_flight, show me all flights from dallas to pittsburgh on monday which leave after 8 o'clock pm,atis_flight,8
+atis_airline, show me a list of all the airlines that offer business class service,atis_airline,3
+atis_flight, very well i'm working on scenario three i'm interested in a flight on a 727 from washington dc to atlanta georgia,atis_flight,8
+atis_flight, i want to fly from boston to dallas,atis_flight,8
+atis_flight, does flight dl 1083 from philadelphia to denver fly on saturdays,atis_flight,8
+atis_airfare, show me the round trip tickets from baltimore to atlanta,atis_airfare,2
+atis_airfare, july seventh what is the cost of a round trip ticket traveling first class on united airlines leaving from denver going to baltimore,atis_airfare,2
+atis_airfare, show me all the night fares between philadelphia and san francisco,atis_airfare,2
+atis_flight, flights from montreal and phoenix to las vegas arriving at the same time,atis_flight,8
+atis_airfare, what is the first class fare from baltimore to dallas,atis_airfare,2
+atis_flight, i would like an early morning flight from chicago into seattle on june first on continental airline,atis_flight,8
+atis_airline, what airline is the flight originating in atlanta on november seventh at noon and arriving in san francisco at 210 pm,atis_airline,3
+atis_flight, show me flights between new york city and las vegas on sunday,atis_flight,8
+atis_flight, all flights from pittsburgh to philadelphia,atis_flight,8
+atis_aircraft, display types of aircraft departing from cleveland to dallas before noon,atis_aircraft,1
+atis_flight, i need a flight on sunday from long beach to columbus,atis_flight,8
+atis_flight, find a flight between denver and oakland the flight should leave in the afternoon and arrive near 5 pm the flight should also be nonstop,atis_flight,8
+atis_flight, what is the first flight from boston to atlanta and what is the last flight from atlanta to boston,atis_flight,8
+atis_flight, what are the flights from chicago to indianapolis,atis_flight,8
+atis_flight, show any flights leaving san francisco on sunday and arriving in pittsburgh,atis_flight,8
+atis_airfare, what is the least expensive airfare between boston and baltimore,atis_airfare,2
+atis_flight, what flights go from san francisco to dallas,atis_flight,8
+atis_flight, hi i'd like a flight from tampa to montreal,atis_flight,8
+atis_flight, are there any nonstop flights leaving from dallas to baltimore july seventh with who united airlines,atis_flight,8
+atis_airfare, what's the cheapest first class airfare from pittsburgh to san francisco,atis_airfare,2
+atis_flight, what are the morning flights from nashville to tacoma and from nashville to san jose in the next two days,atis_flight,8
+atis_flight, show the flights from san francisco to pittsburgh,atis_flight,8
+atis_flight, what flights are there arriving in chicago on continental after 11 pm,atis_flight,8
+atis_quantity, how many flights does each airline have with first class service,atis_quantity,14
+atis_flight, i need a flight after 6 pm on wednesday from oakland to salt lake city,atis_flight,8
+atis_flight, i would like to fly from boston to baltimore what time are the flights in the afternoon,atis_flight,8
+atis_airfare, give me fares from atlanta to baltimore,atis_airfare,2
+atis_flight, show me all flights from boston to denver which arrive in denver wednesday before noon,atis_flight,8
+atis_flight, please give me evening flights leaving philadelphia to san francisco friday,atis_flight,8
+atis_flight, please list all available flights from oakland california to philadelphia on wednesday,atis_flight,8
+atis_flight, what flights are there from milwaukee to phoenix on saturday,atis_flight,8
+atis_flight, does continental airlines fly from pittsburgh to atlanta,atis_flight,8
+atis_flight, what's the cheapest of the dallas to atlanta flights which are after 2 in the afternoon,atis_flight,8
+atis_flight, i would like to see the flights from denver to philadelphia,atis_flight,8
+atis_flight, may i have a list of flights going from boston to denver on the twenty ninth of july,atis_flight,8
+atis_flight, okay and can you tell me for flights departing from dallas to philadelphia the latest flight you would have departing from dallas to philadelphia,atis_flight,8
+atis_airfare, please show me fares from denver to san francisco,atis_airfare,2
+atis_flight, give me flights from san francisco to boston on thursday afternoon,atis_flight,8
+atis_flight, show me the flights from denver to baltimore or washington dc that arrive before or around noon,atis_flight,8
+atis_flight, flights from phoenix to milwaukee,atis_flight,8
+atis_flight, please give me the flights available from boston to pittsburgh on wednesday of next week,atis_flight,8
+atis_ground_service, show ground transportation in denver,atis_ground_service,13
+atis_flight, show me the flights from san diego to newark new jersey,atis_flight,8
+atis_flight_time, can you tell me the time a flight would leave from atlanta to boston in the afternoon,atis_flight_time,11
+atis_airfare, how much does a first class ticket cost from boston to san francisco round trip,atis_airfare,2
+atis_flight, american flights from cincinnati to salt lake city,atis_flight,8
+atis_airfare, show me the cheapest fare from dallas to baltimore,atis_airfare,2
+atis_ground_service, show me the ground transportation in denver,atis_ground_service,13
+atis_airfare, show me the round trip tickets from baltimore to atlanta,atis_airfare,2
+atis_flight, find travel arrangements for a round trip flight from dallas to pittsburgh arriving after 8 pm,atis_flight,8
+atis_airfare, i would like to find the cheapest one way fare from boston to oakland,atis_airfare,2
+atis_abbreviation, what is fare code h,atis_abbreviation,0
+atis_flight, list daily flights from boston to oakland using twa,atis_flight,8
+atis_ground_service, do you have ground transportation between airport and downtown in boston,atis_ground_service,13
+atis_flight, pittsburgh to atlanta wednesday,atis_flight,8
+atis_meal, what are my meal options from boston to denver,other,15
+atis_flight, what flights go from pittsburgh to baltimore after 8 o'clock next wednesday,atis_flight,8
+atis_flight, and flight from oakland to boston leaving after midnight,atis_flight,8
+atis_flight, all am flights departing pittsburgh arriving denver,atis_flight,8
+atis_flight, requesting flight information from boston to denver on wednesday,atis_flight,8
+atis_flight, show me the flights that leave on thursday mornings from atlanta to washington and include whether meals are offered and what the prices are,atis_flight,8
+atis_flight, show me all the flights from charlotte to cleveland,atis_flight,8
+atis_flight, give me flights from denver to baltimore,atis_flight,8
+atis_flight, what is the earliest flight you have leaving boston heading to philadelphia,atis_flight,8
+atis_flight, what flights leave pittsburgh and arrive in los angeles after 5 pm on thursday,atis_flight,8
+atis_flight, show me all the flights from montreal to detroit,atis_flight,8
+atis_flight, list all flights from baltimore to philadelphia,atis_flight,8
+atis_flight, show me flights from boston to washington on monday,atis_flight,8
+atis_flight, show me flights leaving from san francisco to denver on september thirtieth,atis_flight,8
+atis_ground_service, what ground transportation is available in san francisco,atis_ground_service,13
+atis_flight, show me the flights from denver to philadelphia again,atis_flight,8
+atis_flight, show me all the flights from denver to las vegas,atis_flight,8
+atis_flight, yes i need a flight from denver to pittsburgh on july seventh,atis_flight,8
+atis_flight, i need to fly leaving philadelphia to atlanta,atis_flight,8
+atis_flight, flights from cleveland to kansas city on monday,atis_flight,8
+atis_flight, flight information between washington and denver on september third,atis_flight,8
+atis_airfare, what is the cheapest fare from baltimore to dallas in any class,atis_airfare,2
+atis_flight, can you list flights from washington to toronto with the lowest one way fares,atis_flight,8
+atis_flight, list all daily flights between boston and oakland as well as boston and oakland using american airline,atis_flight,8
+atis_airfare, how much does it cost to fly one way from boston to washington first class,atis_airfare,2
+atis_flight, i need a flight from chicago to dallas on continental on june fifth,atis_flight,8
+atis_flight, give me flights from denver to baltimore,atis_flight,8
+atis_ground_service, is there ground transportation in dallas from the dallas airport to downtown dallas,atis_ground_service,13
+atis_flight, display all flights from toronto to san diego on us air with a layover in phoenix,atis_flight,8
+atis_flight, what is the most expensive flight from dallas to baltimore,atis_flight,8
+atis_ground_service, show me ground transportation information for san francisco,atis_ground_service,13
+atis_airfare, show me the lowest fare for a round trip flight from baltimore to dallas,atis_airfare,2
+atis_flight, locate flights from philadelphia to dallas stopping in hartfield,atis_flight,8
+atis_airline, please show me airlines with flights from denver to boston stop philadelphia,atis_airline,3
+atis_flight, on a flight from san francisco to atlanta that leaves before 8 am is there such a flight,atis_flight,8
+atis_flight, what flights from miami to indianapolis,atis_flight,8
+atis_airfare, what is the round trip fare on continental 1291 from denver to san francisco and return,atis_airfare,2
+atis_flight, please list all the arriving and departing flights from general mitchell international,atis_flight,8
+atis_flight, show me all the flights arriving around noon in washington dc from denver,atis_flight,8
+atis_flight, coach class flights on twa from columbus to st. paul,atis_flight,8
+atis_flight#atis_airfare, please give me a list of all the flights between dallas and baltimore and their cost,atis_flight#atis_airfare,9
+atis_flight, which flights from memphis to tacoma also stop in los angeles,atis_flight,8
+atis_flight, what are all flights to denver from philadelphia on sunday,atis_flight,8
+atis_flight, i would like to see flights from denver to philadelphia,atis_flight,8
+atis_airfare, what is the cost of round trip ticket first class between oakland and atlanta,atis_airfare,2
+atis_flight, show all flights on united airlines from san francisco to denver to washington dc,atis_flight,8
+atis_flight, find a flight from philadelphia to san francisco please on delta,atis_flight,8
+atis_ground_service, what ground transportation is there in atlanta,atis_ground_service,13
+atis_abbreviation, what does hou mean,atis_abbreviation,0
+atis_quantity, how many cities are served by american airline with first class flights,atis_quantity,14
+atis_flight, i am interested in booking an early morning flight from dallas into houston on february twenty second and returning late in the evening of february twenty second,atis_flight,8
+atis_flight, i want to fly from philadelphia to dallas with a stop in atlanta on a breakfast flight,atis_flight,8
+atis_flight, which flights depart los angeles destination charlotte that leave on a monday morning,atis_flight,8
+atis_flight, philadelphia to san francisco monday,atis_flight,8
+atis_flight, may i see all nonstop flights from st. petersburg to charlotte,atis_flight,8
+atis_flight, list all the takeoffs and landings at general mitchell international,atis_flight,8
+atis_flight, show me flights from philadelphia to baltimore,atis_flight,8
+atis_flight, please show me all one way first class flights from indianapolis to memphis,atis_flight,8
+atis_flight, list all round trip flights from indianapolis to orlando departing either on december twenty seventh or on december twenty eighth,atis_flight,8
+atis_flight, what delta flights fly from washington to dallas in the morning,atis_flight,8
+atis_flight, i need a flight from philadelphia to denver,atis_flight,8
+atis_flight, flight from dallas to milwaukee,atis_flight,8
+atis_flight, do you have a flight from atlanta to boston,atis_flight,8
+atis_abbreviation, what does fare code y mean,atis_abbreviation,0
+atis_flight, please show me the flights from boston to san francisco,atis_flight,8
+atis_flight, list daily flights from oakland to boston using twa,atis_flight,8
+atis_flight, list the nonstop flights early tuesday morning from dallas to atlanta,atis_flight,8
+atis_flight, round trip houston to las vegas nonstop,atis_flight,8
+atis_flight, what northwest airlines flights leave denver before noon,atis_flight,8
+atis_quantity, how many flights does eastern airlines have from boston to atlanta,atis_quantity,14
+atis_flight, i'd like to see the flights from atlanta to washington dc,atis_flight,8
+atis_flight, i would like information on flights from oakland california to dallas leaving on sunday morning,atis_flight,8
+atis_flight, please list all flights between boston and philadelphia operating on sundays,atis_flight,8
+atis_ground_service, ground transport in denver,atis_ground_service,13
+atis_flight#atis_airfare, give me the flights and fares on december twenty seventh from orlando to indianapolis,atis_flight#atis_airfare,9
+atis_flight, i would like a flight from atlanta to denver,atis_flight,8
+atis_flight, i would like to find a flight from pittsburgh to boston on wednesday and i have to be in boston by one so i'd like a flight out of here no later than 11 am,atis_flight,8
+atis_aircraft, what planes does united use,atis_aircraft,1
+atis_flight, from atlanta to washington dc,atis_flight,8
+atis_flight, i want a flight on twa from boston to san francisco,atis_flight,8
+atis_flight, what flights from atlanta to washington,atis_flight,8
+atis_flight, what are the flights from boston to washington,atis_flight,8
+atis_flight, i would like to book a flight that goes from memphis to las vegas,atis_flight,8
+atis_flight, what is the cheapest flight from denver to pittsburgh leaving on september twenty eighth,atis_flight,8
+atis_flight, show me one way flights from tampa to st. louis departing before 10 am first class,atis_flight,8
+atis_flight, i want to fly from milwaukee to orlando on wednesday evening,atis_flight,8
+atis_flight, what flights leave pittsburgh july fifth after 7 pm and arrive in san francisco,atis_flight,8
+atis_airfare, hi could i get a one way ticket from milwaukee to orlando,atis_airfare,2
+atis_airfare, show me fares from baltimore to philadelphia,atis_airfare,2
+atis_flight, show me the flights from pittsburgh to los angeles on thursday,atis_flight,8
+atis_flight, show me all flights from san francisco to pittsburgh on a monday,atis_flight,8
+atis_flight, i need information on flight from atlanta to denver,atis_flight,8
+atis_flight, give me us air flights for next wednesday from cleveland to miami,atis_flight,8
+atis_flight, show me the flights from dallas to san francisco,atis_flight,8
+atis_flight_time, what is the earliest departure time from boston to denver,atis_flight_time,11
+atis_flight, i need a listing of flights from kansas city missouri to salt lake city utah,atis_flight,8
+atis_flight, what flights from atlanta to toronto,atis_flight,8
+atis_flight, show me the northwest flights from detroit to st. petersburg,atis_flight,8
+atis_airfare, what is the cost of united airlines flight 415 from chicago to kansas city thursday night,atis_airfare,2
+atis_flight, show me the flights leaving from love field,atis_flight,8
+atis_airline, which airline can fly me from atlanta to denver to san francisco,atis_airline,3
+atis_flight, show me flights to san francisco arriving before 1,atis_flight,8
+atis_flight, list all american airlines from milwaukee to phoenix on saturday,atis_flight,8
+atis_flight, show me the flights from chicago to indianapolis,atis_flight,8
+atis_airfare, what's the cheapest fare for a round trip from indianapolis to orlando on december twenty seventh,atis_airfare,2
+atis_flight, what is the last flight out of pittsburgh to boston in the evening on tuesdays,atis_flight,8
+atis_flight, what are all the flights between san francisco and boston,atis_flight,8
+atis_airfare, could you please find me the cheapest one way fare from boston to philadelphia,atis_airfare,2
+atis_ground_service, and how can i get to the boston airport from downtown boston,atis_ground_service,13
+atis_airfare, show me the most expensive fare,atis_airfare,2
+atis_flight, flights from denver to westchester county new york weekdays,atis_flight,8
+atis_flight, i'm looking for a flight that goes from ontario to westchester and stops in chicago,atis_flight,8
+atis_flight, what are the flights from milwaukee to orlando on wednesday,atis_flight,8
+atis_flight, show me flights between memphis tennessee and las vegas,atis_flight,8
+atis_abbreviation, what does the fare code yn mean,atis_abbreviation,0
+atis_airfare, please show me airfare of flight us 345 from boston to pittsburgh,atis_airfare,2
+atis_flight, please give me direct morning flights from pittsburgh to atlanta,atis_flight,8
+atis_flight, philadelphia to san francisco next week tuesday show the flights,atis_flight,8
+atis_flight, instead of denver can i have the same flight from toronto to san diego but stopping in dallas fort worth,atis_flight,8
+atis_ground_service, is there ground transportation in st. louis,atis_ground_service,13
+atis_abbreviation, what is mco,atis_abbreviation,0
+atis_flight, show me flights from boston to washington leaving july fifteen,atis_flight,8
+atis_flight, need an inexpensive flight from baltimore to san francisco,atis_flight,8
+atis_flight, i'd like to fly from tampa to montreal,atis_flight,8
+atis_flight, list all flights from boston to atlanta before 5 o'clock am on thursday,atis_flight,8
+atis_flight, show me the flights from dallas to baltimore at economy level,atis_flight,8
+atis_flight, show me nonstop flights from miami to new york with coach class fares,atis_flight,8
+atis_airfare, what is the fare from boston to san francisco on united airlines flight 21,atis_airfare,2
+atis_flight, i'd like a first class flight from denver to baltimore on january first,atis_flight,8
+atis_flight, show me flights from milwaukee to orlando on a thursday before noon,atis_flight,8
+atis_flight, show me the flights from boston to san francisco on united airlines,atis_flight,8
+atis_ground_service, rental cars in washington dc,atis_ground_service,13
+atis_flight, show me all flights from chicago to kansas city on thursday june seventeenth arriving in kansas city at around 7 o'clock in the evening,atis_flight,8
+atis_flight, tell me about flights from atlanta to charlotte north carolina leaving on monday and arriving in charlotte,atis_flight,8
+atis_flight, which northwest and united flights go through denver before noon,atis_flight,8
+atis_flight, what flights go from atlanta to washington dc on thursday,atis_flight,8
+atis_flight, afternoon flights from boston to san francisco please that leave in the afternoon,atis_flight,8
+atis_flight, show all united flights between boston and philadelphia,atis_flight,8
+atis_flight, please list all flights from dallas to philadelphia on monday,atis_flight,8
+atis_airline, what airlines fly between san francisco and denver,atis_airline,3
+atis_airfare, what are the fares for flights from charlotte to newark on tuesday and wednesday,atis_airfare,2
+atis_flight, show me flights from boston to denver on wednesday,atis_flight,8
+atis_flight, show me flights from oakland to dallas on sunday,atis_flight,8
+atis_flight, what is the least expensive business class flight between atlanta and dallas,atis_flight,8
+atis_airfare, what is the cost of a round trip ticket first class between oak and atl,atis_airfare,2
+atis_flight, what flights are available from pittsburgh to baltimore on july twenty fifth 1991,atis_flight,8
+atis_flight, list all flights going from boston to atlanta after 6 o'clock pm on wednesday,atis_flight,8
+atis_flight, are there any flights next monday morning from pittsburgh to san francisco,atis_flight,8
+atis_airline, show me the airlines that fly from denver to san francisco,atis_airline,3
+atis_flight, show me the delta flights from san francisco to boston,atis_flight,8
+atis_flight, philadelphia to boston saturday,atis_flight,8
+atis_flight, show me flights from dallas to baltimore,atis_flight,8
+atis_flight, what are the flights from cleveland to indianapolis on wednesday may twelfth on either twa delta or continental,atis_flight,8
+atis_ground_service, is there ground transportation in baltimore,atis_ground_service,13
+atis_flight, list daily flights from denver to baltimore,atis_flight,8
+atis_flight, all flights to baltimore after 6 pm,atis_flight,8
+atis_flight, please list all flights tuesday dallas atlanta,atis_flight,8
+atis_flight, i need to go to pittsburgh and denver,atis_flight,8
+atis_flight, please list the flights from toronto to washington dc,atis_flight,8
+atis_flight, give me the cheapest flight from dallas to baltimore on saturday,atis_flight,8
+atis_airline, what airlines fly from st. petersburg to milwaukee and from milwaukee to tacoma,atis_airline,3
+atis_flight, i'd like to fly from boston to san francisco could you find me the cheapest fare,atis_flight,8
+atis_flight, the earliest flight from boston to san francisco please that will be serving a meal,atis_flight,8
+atis_flight, what are the flights on january first 1992 from boston to san francisco,atis_flight,8
+atis_flight, flight from boston to baltimore,atis_flight,8
+atis_airline, which airline has the most arrivals in atlanta,atis_airline,3
+atis_flight, all flights from boston to philadelphia which show up on tuesday afternoon,atis_flight,8
+atis_airfare, show prices for all flights from baltimore to dallas on july twenty ninth,atis_airfare,2
+atis_ground_service, is there ground transportation in oakland,atis_ground_service,13
+atis_flight, flight from ontario to orlando that departs 9 hours before arriving,atis_flight,8
+atis_airfare, what is the round trip first class fare on united from boston to san francisco,atis_airfare,2
+atis_abbreviation, what is yyz,atis_abbreviation,0
+atis_flight, please show me the flights available from san francisco to pittsburgh on tuesday,atis_flight,8
+atis_flight, are there any later flights than 810 pm leaving from milwaukee for tacoma tomorrow evening,atis_flight,8
+atis_airfare, what is the least expensive fare from baltimore to san francisco leaving on september thirtieth,atis_airfare,2
+atis_flight, show me all flights from denver to burbank,atis_flight,8
+atis_flight, what is the earliest flight between logan and bwi,atis_flight,8
+atis_flight, i want to fly denver to pittsburgh,atis_flight,8
+atis_flight, please give me all flights from dallas to oakland before noon,atis_flight,8
+atis_flight, from new york to toronto on thursday morning,atis_flight,8
+atis_aircraft, sure i'd like to determine what aircraft are use on july seventh leaving from boston and arriving in atlanta on july seventh,atis_aircraft,1
+atis_flight, i'd like to fly from philadelphia to san francisco with a stopover in dallas,atis_flight,8
+atis_flight, what are the flights from orlando to cleveland on us air that arrive around 10 pm,atis_flight,8
+atis_flight, i need information on flights for tuesday leaving baltimore for dallas dallas to boston and boston to baltimore,atis_flight,8
+atis_flight, oh let's see does eastern airline have a flight from atlanta to washington,atis_flight,8
+atis_flight, show me all flights from san diego to miami with a stop in denver,atis_flight,8
+atis_flight, i would like to fly from atlanta to boston arriving in boston at 5 pm,atis_flight,8
+atis_flight, show me the flights on delta or twa which go through atlanta,atis_flight,8
+atis_airfare, what is the fare on november seventh going one way from pittsburgh to philadelphia,atis_airfare,2
+atis_flight, list all flights from chicago to seattle on continental which depart on saturday and serve meals,atis_flight,8
+atis_flight, all flights from denver colorado to pittsburgh pennsylvania,atis_flight,8
+atis_flight, i want a flight on twa from boston to denver,atis_flight,8
+atis_flight, display all flights from toronto to san diego on us air stopping over in denver,atis_flight,8
+atis_flight, i need a flight from san francisco to philadelphia,atis_flight,8
+atis_flight, okay could you tell me what flight leaves dallas to san francisco by united airline,atis_flight,8
+atis_flight, show me flights from baltimore to philadelphia,atis_flight,8
+atis_airfare, round trip fares from baltimore to philadelphia under 1000 dollars,atis_airfare,2
+atis_flight, all flights from denver to pittsburgh leaving after 6 pm and before 7 pm,atis_flight,8
+atis_distance, how long does it take to get from kansas city to st. paul,atis_distance,7
+atis_flight, i need a flight from toronto to san diego with a layover in washington dc on air canada,atis_flight,8
+atis_flight, what night flight do you have from san francisco to denver on united on the evening of august twenty seventh,atis_flight,8
+atis_flight, show me the flights from denver to philadelphia and the flights from pittsburgh to philadelphia,atis_flight,8
+atis_flight, what flights leave from phoenix to nashville on american airlines,atis_flight,8
+atis_abbreviation, what is ewr,atis_abbreviation,0
+atis_ground_service, what ground transportation is available in san francisco,atis_ground_service,13
+atis_aircraft, well i'll try last time tell me the kind of aircraft united airlines flies from denver to san francisco before 10 o'clock in the morning,atis_aircraft,1
+atis_flight, flights from denver to pittsburgh on wednesday,atis_flight,8
+atis_flight, show me the flights from atlanta to washington dc on thursday evening,atis_flight,8
+atis_ground_service, i will need a car at new york,atis_ground_service,13
+atis_flight, information on american airline flights from washington to philadelphia early morning times of flight,atis_flight,8
+atis_flight, show me the us air flights from atlanta to boston,atis_flight,8
+atis_flight, next sunday flights from miami to cleveland after 1200 hours,atis_flight,8
+atis_abbreviation, what does fare code qo mean,atis_abbreviation,0
+atis_flight, list the flights from st. petersburg to toronto,atis_flight,8
+atis_airfare, what are the prices of these flights,atis_airfare,2
+atis_flight, newark to cleveland,atis_flight,8
+atis_flight, denver to atlanta,atis_flight,8
+atis_airport, houston airports,atis_airport,4
+atis_flight, list the earliest flights from st. paul to houston,atis_flight,8
+atis_airline, show me the airlines that fly between toronto and denver,atis_airline,3
+atis_flight, is there a flight from atlanta to san francisco on november seventh at noon,atis_flight,8
+atis_flight, show me all the flights from denver and all the flights from miami that arrive at baltimore around noon,atis_flight,8
+atis_flight, what flights leave phoenix on wednesday evening and arrive in milwaukee,atis_flight,8
+atis_flight, on friday i need to see all flights that leave atlanta and arrive in dallas before 6 pm,atis_flight,8
+atis_flight, i want information on flights from atlanta to washington dc i want to leave wednesday after 4 pm or thursday before 9 am,atis_flight,8
+atis_flight, please list the flights from st. paul to kansas city on friday night that serve meals,atis_flight,8
+atis_quantity, how many daily us air flights are there between philadelphia and pittsburgh,atis_quantity,14
+atis_flight, show me flights from los angeles to pittsburgh on monday evening,atis_flight,8
+atis_airline, of all airlines which airline has the most arrivals in atlanta,atis_airline,3
+atis_airline, does any airline have an early afternoon flight from boston to pittsburgh,atis_airline,3
+atis_ground_service, what type of ground transportation is available in washington,atis_ground_service,13
+atis_flight, show me flights from san francisco to denver on weekdays,atis_flight,8
+atis_flight, show me flights from baltimore to boston,atis_flight,8
+atis_flight, i need a flight from san francisco to boston that leaves after 10 pm,atis_flight,8
+atis_flight, what is the least expensive flight from atlanta to boston,atis_flight,8
+atis_airfare, what is the cheapest fare for flights from boston to dallas,atis_airfare,2
+atis_flight, what are the flights from pittsburgh to denver,atis_flight,8
+atis_abbreviation, what does ewr stand for,atis_abbreviation,0
+atis_flight, minneapolis to phoenix on monday,atis_flight,8
+atis_flight, show me the flights from baltimore to philadelphia,atis_flight,8
+atis_flight, list all the landings at general mitchell international,atis_flight,8
+atis_flight, which of the flights from pittsburgh to baltimore on july twenty fifth 1991 carries the smallest number of passengers,atis_flight,8
+atis_flight, list the flights from philadelphia to dallas on american airlines,atis_flight,8
+atis_flight, flight from dallas to boston tomorrow,atis_flight,8
+atis_flight, list the flights on friday afternoon from philadelphia to oakland,atis_flight,8
+atis_flight, show me all the flights from new york to milwaukee,atis_flight,8
+atis_aircraft, what type of aircraft leaving after 2 pm from boston to oakland,atis_aircraft,1
+atis_flight, show united flights between pittsburgh and baltimore,atis_flight,8
+atis_flight, i want to fly from boston to san francisco,atis_flight,8
+atis_flight, give me a flight from tampa to charlotte on sunday,atis_flight,8
+atis_aircraft, i want to go and take a plane in atlanta and fly to boston,atis_aircraft,1
+atis_flight, please list all flights leaving on thursday morning from new york city to toronto,atis_flight,8
+atis_flight, list all flights going from boston to atlanta after 6 o'clock on wednesday and before 7 o'clock am on thursday,atis_flight,8
+atis_flight, what flights go from san francisco to denver on mondays,atis_flight,8
+atis_flight, what is the latest flight departing from boston to san francisco,atis_flight,8
+atis_flight, list evening flights tomorrow from phoenix to detroit,atis_flight,8
+atis_flight, give me the flights from pittsburgh to los angeles on thursday evening,atis_flight,8
+atis_flight, show me all flights from philadelphia to atlanta that leave after 5 pm on wednesday,atis_flight,8
+atis_flight, show me all flights from pittsburgh to philadelphia which arrive before 8 o'clock am on wednesday,atis_flight,8
+atis_flight, are there any flights from denver to atlanta with stops in pittsburgh,atis_flight,8
+atis_flight, what are the early morning flights from boston to denver,atis_flight,8
+atis_flight, show me flights from san francisco to denver after 4 pm,atis_flight,8
+atis_flight, show me the flights from boston to pittsburgh,atis_flight,8
+atis_flight, please list all flights from san francisco to pittsburgh on sunday,atis_flight,8
+atis_ground_service#atis_ground_fare, what ground transportation is available from the pittsburgh airport to downtown and how much does it cost,other,15
+atis_flight, may i have a listing of flights from long beach to columbus ohio on tuesday,atis_flight,8
+atis_abbreviation, what is restriction ap 57,atis_abbreviation,0
+atis_flight, tell me about flights from salt lake city to st. petersburg,atis_flight,8
+atis_city, where is mco,atis_city,6
+atis_aircraft, show me the type of aircraft that cp uses,atis_aircraft,1
+atis_airline, what airlines have business class,atis_airline,3
+atis_flight, what is the earliest flight from washington to atlanta leaving on wednesday september fourth,atis_flight,8
+atis_airline, which airline has the most business class flights,atis_airline,3
+atis_flight, i'd also like to see a list of the flights from pittsburgh to atlanta,atis_flight,8
+atis_flight, i'd like information on flights between philadelphia and san francisco with a stop in dallas,atis_flight,8
+atis_flight, list all flights going from boston to atlanta on wednesday after 6 o'clock pm on wednesday,atis_flight,8
+atis_aircraft, please inform me the type of aircraft used on a flight from atlanta to denver before 12 o'clock noon,atis_aircraft,1
+atis_flight, what are the flights from san francisco to washington dc,atis_flight,8
+atis_flight, please list the flights from dallas fort worth to boston on july twenty third,atis_flight,8
+atis_abbreviation, what does restriction ap 57 mean,atis_abbreviation,0
+atis_flight, i'd like to fly nonstop from atlanta to baltimore and get there at 7 pm,atis_flight,8
+atis_flight, can you list all flights from toronto to san diego,atis_flight,8
+atis_airfare, round trip fares from pittsburgh to philadelphia under 1000 dollars,atis_airfare,2
+atis_flight, please give me information on a flight on april seventeen from philadelphia to boston as early as possible,atis_flight,8
+atis_flight, what flights leave boston and arrive in philadelphia before 7 am,atis_flight,8
+atis_flight, do any of the continental flights from boston to san francisco stop in denver,atis_flight,8
+atis_airfare, what is the fare on the thrift economy flight from boston to san francisco,atis_airfare,2
+atis_abbreviation, what is ewr,atis_abbreviation,0
+atis_flight, i would like the flights available from boston to denver arriving in denver on 9 o'clock wednesday morning on or by 9 o'clock wednesday morning,atis_flight,8
+atis_flight, wednesday morning flights between baltimore and newark,atis_flight,8
+atis_flight, what is your earliest flight from boston to washington on august twenty seventh,atis_flight,8
+atis_flight, list nonstop flights from burbank to denver arriving by 6 pm,atis_flight,8
+atis_flight, i would like information on a flight between washington and san francisco with a stopover in dallas,atis_flight,8
+atis_flight, list flights from detroit to san diego on thursday,atis_flight,8
+atis_flight, i'm trying to fly from denver to boston and i want a flight that serves a meal,atis_flight,8
+atis_flight, list the flights from baltimore to seattle that stop in minneapolis,atis_flight,8
+atis_flight, list all flights from baltimore to philadelphia,atis_flight,8
+atis_flight, show me the flights from dallas to baltimore in first class,atis_flight,8
+atis_flight, i'd like a flight on american from newark to nashville,atis_flight,8
+atis_flight, what are all the flights into atlanta's airport,atis_flight,8
+atis_flight, give me the flights from kansas city to chicago leaving next wednesday arriving at chicago at about 7 pm,atis_flight,8
+atis_flight, i would like to book an early morning flight from tampa to charlotte on april sixth,atis_flight,8
+atis_flight, what flights are there from minneapolis to chicago,atis_flight,8
+atis_flight, show me flights from pittsburgh to philadelphia on wednesday morning,atis_flight,8
+atis_flight_time, show me times for flights from san francisco to atlanta,atis_flight_time,11
+atis_flight, give me the flights from memphis tennessee to charlotte north carolina,atis_flight,8
+atis_airfare, what is the price of a one way fare from atlanta to boston,atis_airfare,2
+atis_flight, what is the cheapest coach flight between dallas and baltimore leaving august tenth,atis_flight,8
+atis_ground_service, what ground transportation is available from the pittsburgh airport,atis_ground_service,13
+atis_flight, please list all flights between boston and san francisco nonstop,atis_flight,8
+atis_ground_service, what is the available ground transportation between the airport in denver and downtown,atis_ground_service,13
+atis_flight, can you show me the cheapest round trip flights between denver and pittsburgh,atis_flight,8
+atis_flight, what are all the flights from boston to dallas,atis_flight,8
+atis_flight, flights from boston flights from philadelphia to boston on monday,atis_flight,8
+atis_flight, list flights from philadelphia to dallas that stop in atlanta,atis_flight,8
+atis_flight, show me the earliest flight from boston to san francisco,atis_flight,8
+atis_flight, i like to see the information for flights from pittsburgh to san francisco leaving pittsburgh after 12 pm,atis_flight,8
+atis_flight, show me the cheapest flights from atlanta to denver,atis_flight,8
+atis_flight, is the american flight 813 from boston to oakland a nonstop flight,atis_flight,8
+atis_flight_time, what time are the flights leaving from denver to pittsburgh on july seventh,atis_flight_time,11
+atis_flight, san francisco to philadelphia please,atis_flight,8
+atis_flight, what are the flights from dallas to philadelphia,atis_flight,8
+atis_flight, i need a united airlines flight from denver to baltimore on saturday,atis_flight,8
+atis_flight, show me all the flights from philadelphia to san francisco,atis_flight,8
+atis_flight, show flights between toronto and san francisco,atis_flight,8
+atis_flight, what flights are available from boston to dallas,atis_flight,8
+atis_flight, please show me flights from philadelphia to baltimore between 10 am and 2 pm,atis_flight,8
+atis_abbreviation, what is the yn code,atis_abbreviation,0
+atis_flight, okay tell me what the earliest flight is that leaves between atlanta and denver,atis_flight,8
+atis_airfare, what is the lowest fare united charges between boston and san francisco,atis_airfare,2
+atis_flight, what is the earliest flight from boston to atlanta,atis_flight,8
+atis_flight, give me flights that arrive in baltimore from denver,atis_flight,8
+atis_flight, which united airlines flights go through denver,atis_flight,8
+atis_flight, i'd like a flight on july ninth from orlando to kansas city in the afternoon,atis_flight,8
+atis_airline, what airline is dl,atis_airline,3
+atis_flight, find travel arrangements for a round trip flight from boston to pittsburgh,atis_flight,8
+atis_flight, does midwest express serve montreal,atis_flight,8
+atis_flight, list all us air flights from miami to cleveland leaving on sunday afternoon,atis_flight,8
+atis_ground_service, are there any limousines or taxi services available at the boston airport,atis_ground_service,13
+atis_flight, show me all flights from oakland to philadelphia on saturday which serve a meal,atis_flight,8
+atis_flight, i'm sorry i want to book a flight from atlanta to denver colorado,atis_flight,8
+atis_flight, list flights from denver to san francisco no denver to philadelphia,atis_flight,8
+atis_airline, show me the airlines between toronto and denver,atis_airline,3
+atis_flight, please list the flights from pittsburgh to baltimore arriving may seventh,atis_flight,8
+atis_flight, i'd like to see flights from pittsburgh to atlanta,atis_flight,8
+atis_quantity, how many united flights are there from san francisco please,atis_quantity,14
+atis_flight, i'd like to make a trip between atlanta and boston i wish to know the cheapest fare,atis_flight,8
+atis_flight, find me the earliest flight from boston to atlanta and the latest return to boston on the same day,atis_flight,8
+atis_distance, what is the distance from san francisco international airport to san francisco,atis_distance,7
+atis_flight_time, what is the departure time of the latest flight of united airlines from denver to boston,atis_flight_time,11
+atis_flight, what's the earliest flight from boston to bwi that serves lunch,atis_flight,8
+atis_quantity, how many fare codes belong to economy class,atis_quantity,14
+atis_flight, give me flights from pittsburgh to baltimore,atis_flight,8
+atis_flight, i'd like to go from st. paul to kansas city on friday with a meal,atis_flight,8
+atis_aircraft, what kind of airplane is flight ua 270 from denver to philadelphia,atis_aircraft,1
+atis_flight, i'd like to see flights from baltimore to atlanta that arrive before noon and i'd like to see flights from denver to atlanta that arrive before noon,atis_flight,8
+atis_flight, show me all flights from miami to new york,atis_flight,8
+atis_flight, i need a flight from los angeles to charlotte today,atis_flight,8
+atis_flight, what flights are there from new york city to las vegas,atis_flight,8
+atis_flight, what is the earliest flight that i can get from bwi to boston logan,atis_flight,8
+atis_flight, all flights from boston to washington dc on november eleventh,atis_flight,8
+atis_flight, show me the first flight that arrives in toronto from cincinnati,atis_flight,8
+atis_flight, give me the flights from phoenix to milwaukee on wednesday,atis_flight,8
+atis_flight, give me the flights from washington dc to philadelphia for december second,atis_flight,8
+atis_airfare, show me fares leaving on tuesdays from denver to dallas,atis_airfare,2
+atis_flight, what flights go from philadelphia to san francisco via dallas,atis_flight,8
+atis_flight, what are the flights from denver to pittsburgh,atis_flight,8
+atis_flight, show me the flights leaving saturday or sunday from milwaukee to phoenix,atis_flight,8
+atis_flight, what flights from st. paul to kansas city on friday with lunch served,atis_flight,8
+atis_flight, show me the flights from baltimore to oakland,atis_flight,8
+atis_flight, how do you get from the airport to downtown dallas please,atis_flight,8
+atis_flight, what afternoon flights are available from atlanta to san francisco,atis_flight,8
+atis_ground_service, tell me about the ground transportation in chicago,atis_ground_service,13
+atis_flight, please arrange a flight for me from denver to san francisco on us air,atis_flight,8
+atis_flight, show me flights from philadelphia to oakland on friday,atis_flight,8
+atis_flight, need a flight from pittsburgh to denver,atis_flight,8
+atis_flight, find a flight from boston to washington on monday,atis_flight,8
+atis_flight, boston to denver monday,atis_flight,8
+atis_flight, give me the latest flight tomorrow on american airlines from milwaukee to tacoma,atis_flight,8
+atis_flight, show flights leaving miami to cleveland on us air that leave after noon,atis_flight,8
+atis_aircraft, what types of aircraft can i get a first class ticket from philadelphia to dallas,atis_aircraft,1
+atis_flight, i want to fly from philadelphia to dallas to san francisco on monday july eighth,atis_flight,8
+atis_flight, show me one way flights from milwaukee to orlando,atis_flight,8
+atis_flight, what are the sunday flights from oakland to washington dc,atis_flight,8
+atis_flight, nonstop flights denver to kansas city,atis_flight,8
+atis_flight, is there one stop with the us air boston leaving at 705 to atlanta,atis_flight,8
+atis_airfare, show me round trip fares from las vegas to houston nonstop,atis_airfare,2
+atis_flight, flights from pittsburgh to baltimore arriving between 4 and 5 pm,atis_flight,8
+atis_flight, show me all flights from toronto,atis_flight,8
+atis_flight, what are the flights from boston to san francisco,atis_flight,8
+atis_airfare, show me all fares from new york to miami leaving on a tuesday,atis_airfare,2
+atis_flight, all flights before 10 am boston denver,atis_flight,8
+atis_flight, what are the flights from baltimore to dallas on sunday afternoon,atis_flight,8
+atis_flight, flights from cincinnati to los angeles departing after 718 am,atis_flight,8
+atis_flight, what are the flights on tuesday october first from atlanta to baltimore,atis_flight,8
+atis_flight, show me one way flights from milwaukee to orlando wednesday,atis_flight,8
+atis_flight, show me the american airline flights leaving phoenix on wednesday and arriving in milwaukee,atis_flight,8
+atis_flight, i would like a flight from philadelphia to dallas arrive dallas about 12 noon,atis_flight,8
+atis_flight, i want to fly from miami to chicago on american airlines and arrive at around 5 o'clock in the afternoon show me all flights,atis_flight,8
+atis_airfare, show me all fares between philadelphia and san francisco that are less than 200 dollars one way,atis_airfare,2
+atis_flight, what is the earliest flight from memphis to las vegas,atis_flight,8
+atis_flight, what flights on united leave la guardia for san jose and arrive around 10 pm,atis_flight,8
+atis_ground_service, what kind of ground transportation is there in dallas,atis_ground_service,13
+atis_airfare, what would be cost of a round trip from pittsburgh to san francisco,atis_airfare,2
+atis_airfare, how much is an economy ticket from washington to san francisco on september thirtieth,atis_airfare,2
+atis_flight, is there a united flight from baltimore to san francisco on the morning of august twenty seventh,atis_flight,8
+atis_ground_service, what sort of ground transportation is there in washington dc,atis_ground_service,13
+atis_flight, i'd like to know the information from boston to philadelphia nonstop,atis_flight,8
+atis_flight, i'd like to know the earliest flight from boston to atlanta,atis_flight,8
+atis_flight, what flights are available on sunday to pittsburgh from san francisco,atis_flight,8
+atis_airfare, what is the price of a one way fare from boston to denver on continental airlines,atis_airfare,2
+atis_flight, show me all flights from denver to san francisco,atis_flight,8
+atis_ground_service, what ground transportation is available in newark,atis_ground_service,13
+atis_flight, find me the earliest flight from boston to denver that serves breakfast,atis_flight,8
+atis_flight, information on flights from pittsburgh to philadelphia,atis_flight,8
+atis_flight, list the wednesday flights from denver to baltimore arriving in baltimore between 1115 am and 1245 pm,atis_flight,8
+atis_flight, show me flights from tampa to st. louis leaving before 10 am,atis_flight,8
+atis_flight, i would like to find flights from columbus to minneapolis on monday june fourteenth early in the morning or in the evening sunday june thirteenth thank you,atis_flight,8
+atis_ground_service, what ground transportation is there in atlanta,atis_ground_service,13
+atis_airfare, what's the lowest round trip fare from atlanta to pittsburgh,atis_airfare,2
+atis_flight, what does flight code us mean,atis_flight,8
+atis_flight, is there a flight between philadelphia and denver that leaves philadelphia around 2 o'clock in the afternoon,atis_flight,8
+atis_flight, i need a cheap flight from baltimore to san francisco,atis_flight,8
+atis_flight, can you tell me which flights go from memphis to tacoma and make a stop in los angeles,atis_flight,8
+atis_flight, what flights depart from charlotte to newark that leave in the afternoon or leave in the evening,atis_flight,8
+atis_flight, list all the flights that arrive at general mitchell international from various cities,atis_flight,8
+atis_flight_time, i would like a schedule of flights from denver to san francisco on tuesday,atis_flight_time,11
+atis_flight, what flights from st. paul to kansas city on friday with a meal,atis_flight,8
+atis_city, what city is mco,atis_city,6
+atis_flight, flights from washington dc to denver,atis_flight,8
+atis_flight, show me all flights with fares from pittsburgh to san francisco,atis_flight,8
+atis_flight, show me the flights from westchester county to cincinnati,atis_flight,8
+atis_flight, what are the cheapest one way flights from pittsburgh to atlanta,atis_flight,8
+atis_flight, show me the earliest flight on wednesday from baltimore to newark,atis_flight,8
+atis_quantity, how many flights does twa have with business class,atis_quantity,14
+atis_flight, please show me all the flights from denver to oakland that are nonstop,atis_flight,8
+atis_flight, i'd like to know if you have any flights from denver to philadelphia,atis_flight,8
+atis_flight, okay give me the flights that leave denver after 7 pm next monday arriving in boston,atis_flight,8
+atis_flight, are there any flights from dallas fort worth to boston leaving before 10 am,atis_flight,8
+atis_flight, i'd like to fly from boston to baltimore,atis_flight,8
+atis_flight, show me early friday morning flights from san francisco to boston,atis_flight,8
+atis_flight, what flights from miami to indianapolis on sunday,atis_flight,8
+atis_flight, please list the shortest one stop flight from ontario california to orlando florida,atis_flight,8
+atis_flight, show me all flights from san francisco to boston philadelphia or baltimore,atis_flight,8
+atis_flight, philadelphia to dallas saturday,atis_flight,8
+atis_flight, show me all the flights out of boston today,atis_flight,8
+atis_airline, what airlines fly from dallas to baltimore,atis_airline,3
+atis_flight, show me flights going from san francisco to pittsburgh first class on monday of leaving after 12 noon,atis_flight,8
+atis_flight, what flights are there from boston to dallas,atis_flight,8
+atis_flight, i want to make a round trip flight from washington to san francisco and return,atis_flight,8
+atis_airfare, please show me all fares for flights from denver to oakland,atis_airfare,2
+atis_airfare, show me round trip fares from new york to miami,atis_airfare,2
+atis_capacity, what is the seating capacity of the various airplanes that united airlines uses,atis_capacity,5
+atis_flight, please show me flights from boston to denver with a stopover in philadelphia,atis_flight,8
+atis_flight, show me the flights from indianapolis to orlando with round trip fares less than 1288,atis_flight,8
+atis_abbreviation, what is sa,atis_abbreviation,0
+atis_flight, what is the last flight of the day to leave baltimore for boston,atis_flight,8
+atis_flight, what's the cheapest flight from baltimore to dallas on american,atis_flight,8
+atis_flight, the cheapest flights between boston and philadelphia which arrive between 3 and 5 o'clock on tuesday,atis_flight,8
+atis_flight, i need the earliest flight from denver to boston that serves dinner,atis_flight,8
+atis_flight, i want a flight originating in denver going to pittsburgh and atlanta in either order,atis_flight,8
+atis_flight, what's the cheapest one way flight from denver to pittsburgh,atis_flight,8
+atis_flight, give me the flights from pittsburgh to los angeles thursday evening,atis_flight,8
+atis_aircraft, what type of aircraft leaves from boston to washington dc at 9 am during a weekday,atis_aircraft,1
+atis_flight, show me the flights from boston to pittsburgh on wednesdays and thursdays,atis_flight,8
+atis_flight, i'd like to leave from boston on tuesday and i'd like to leave sometime in the morning,atis_flight,8
+atis_flight, please show me all the flights from indianapolis to san diego tomorrow,atis_flight,8
+atis_flight, what are the flights from dallas to baltimore,atis_flight,8
+atis_flight, show flights from baltimore to san francisco between 6 pm and 8 pm on friday,atis_flight,8
+atis_flight, from las vegas to phoenix departing in the morning,atis_flight,8
+atis_meal, do i get a meal on the atlanta to bwi flight eastern 210,other,15
+atis_flight, i'd like to find the earliest flight possible from san francisco to atlanta,atis_flight,8
+atis_ground_fare, what are the rental car rates in san francisco,atis_ground_fare,12
+atis_flight, please list the friday night flights from st. paul to kansas city,atis_flight,8
+atis_flight, information on american airlines flight from washington to philadelphia,atis_flight,8
+atis_airfare, economy fares new york to miami round trip,atis_airfare,2
+atis_flight, i want a flight from milwaukee to orlando one way leaving after 5 pm on wednesday,atis_flight,8
+atis_flight, show me flights from denver to philadelphia,atis_flight,8
+atis_flight, what flights from new york to los angeles after 10 am,atis_flight,8
+atis_flight, please give me flights available from baltimore to philadelphia,atis_flight,8
+atis_flight#atis_airfare, show all flights and fares from denver to san francisco,atis_flight#atis_airfare,9
+atis_flight, does us air have a flight from toronto to salt lake city monday may thirty first,atis_flight,8
+atis_abbreviation, what is booking class c,atis_abbreviation,0
+atis_flight, what united airlines flights go through denver,atis_flight,8
+atis_ground_service, what kind of ground transportation is available in denver,atis_ground_service,13
+atis_flight, show me the flights from boston to denver,atis_flight,8
+atis_flight, what are the flights available in the morning between boston and denver,atis_flight,8
+atis_flight, is there a flight from atlanta to san francisco that stops over in denver,atis_flight,8
+atis_flight, i need information on flights leaving philadelphia on friday arriving in oakland california,atis_flight,8
+atis_flight, find me a flight on united from boston to san francisco with a stopover in denver,atis_flight,8
+atis_flight, i need to spend much of a day on the ground in atlanta find me an early flight from boston and the lastest possible flight back from atlanta,atis_flight,8
+atis_flight, flights from pittsburgh to baltimore between 10 am and 2 pm,atis_flight,8
+atis_flight, what flights depart newark for tampa on friday,atis_flight,8
+atis_flight, flights from baltimore to philadelphia where the round trip fare is less than 1000 dollars,atis_flight,8
+atis_flight, i would like a flight from philadelphia to san francisco but i would like to stop in dallas,atis_flight,8
+atis_ground_service, please give grounds transportation at dallas airport,atis_ground_service,13
+atis_flight, i live in washington and i would like to make a trip to san francisco can you tell me which airlines connect with those two cities,atis_flight,8
+atis_flight, are there any flights from denver to atlanta which connect in pittsburgh,atis_flight,8
+atis_airfare, what is the fare for flights from denver to atlanta,atis_airfare,2
+atis_airline, what airline stands for hp,atis_airline,3
+atis_flight, what are flights between boston and pittsburgh on august tenth,atis_flight,8
+atis_flight, flights from new york to miami,atis_flight,8
+atis_flight, what about the eastern airlines flights arriving in pittsburgh between 12 and 4 in the afternoon,atis_flight,8
+atis_flight, show me the economy flights from baltimore to dallas,atis_flight,8
+atis_flight, i want to fly from boston to denver and i don't want any stopovers and i'd like to fly only during the afternoon,atis_flight,8
