@@ -1,3 +1,57 @@
+# ATIS Intent Classifier: a High-Confidence Escalation Router
+
+## What this is
+
+A single-notebook benchmark of four text classifiers, framed as the "first half" of a chatbot escalation system. The premise: a deployed chatbot can confidently handle the common intents it was trained for and should escalate everything else (rare intents, ambiguous phrasing, things outside its scope) to a human. To make that work, you need a classifier that **knows when it doesn't know** — one that's willing to predict an "I don't recognize this" bucket instead of forcing every query into a known class.
+
+This project tests whether different classifier families differ on that specific behaviour, on a small, controlled dataset.
+
+## The dataset (ATIS)
+
+[ATIS](https://www.kaggle.com/datasets/hassanamin/atis-airlinetravelinformationsystem) is a classic intent-classification corpus of ~5,800 spoken-style queries about airline travel ("show me flights from boston to denver tomorrow morning"). Each query has one of ~25 intent labels (`atis_flight`, `atis_airfare`, `atis_ground_service`, etc.). It's severely imbalanced — `atis_flight` alone is ~70% of the data, and several intents have fewer than 10 examples in the entire dataset.
+
+## The escalation framing
+
+Rather than treat every rare intent as its own class, all intents with **fewer than 10 examples are merged into a single synthetic `other` class**. That `other` class becomes the proxy for "queries the chatbot wasn't built for" — the things a real escalation router would need to flag.
+
+So the central question becomes: **how well can each model recall the `other` class?** A model that never predicts `other` is useless as an escalation signal, no matter how good its overall accuracy looks.
+
+## What I built
+
+A single Jupyter notebook (`Escalation Detection Model.ipynb`) that, end-to-end:
+
+1. Pulls the ATIS dataset from Kaggle, merges rare intents into `other`, and stratified-splits 70/15/15.
+2. Trains and evaluates **four classifiers** on the same data:
+   - **TF-IDF + Logistic Regression** (naive)
+   - **TF-IDF + Logistic Regression** (class-weighted)
+   - **DistilBERT** fine-tuned (naive), with a learning-rate sweep over `{1e-5, 3e-5, 5e-5}`
+   - **DistilBERT** fine-tuned (class-weighted, custom `WeightedTrainer` with balanced cross-entropy)
+3. Scores all four on the held-out test set, writes per-class reports, confusion matrix heatmaps, error CSVs, and a final results JSON.
+
+**Primary metric:** recall on the `other` class. **Secondary:** macro-F1 (so the imbalance doesn't let majority-class accuracy paper over real failures).
+
+The full pipeline runs on a free Colab T4 in about 30 minutes.
+
+## Headline results (test set)
+
+| Model | Accuracy | Macro-F1 | Recall on "other" |
+|---|---:|---:|---:|
+| TF-IDF + LogReg, naive          | 0.90 | 0.339 | 0.00 |
+| TF-IDF + LogReg, class-weighted | 0.93 | 0.822 | 0.00 |
+| DistilBERT, naive               | —    | 0.945 | 0.67 |
+| DistilBERT, class-weighted      | —    | 0.934 | 0.67 |
+
+The big finding: **only the transformer ever predicts `other`.** Both TF-IDF variants score zero recall on the escalation class regardless of weighting, while both DistilBERT variants get 2-of-3 right. Class weighting helps the linear model dramatically but slightly hurts DistilBERT — discussed below.
+
+## How to read this repo
+
+- `Escalation Detection Model.ipynb` — the entire pipeline, fully annotated section by section. Open this first.
+- `data/{train,val,test}.csv` — the exact 70/15/15 split used (with the `other` remap already applied), so results are reproducible without re-pulling Kaggle.
+- `errors/errors_distilbert_{naive,weighted}.csv` — every test-set misclassification, with true and predicted labels. The error analysis below walks through them.
+- The rest of this README is the project report: discussion of *why* the results came out this way, what the limitations are, and what would come next.
+
+---
+
 ## Discussion
 
 **Class weighting helped Logistic Regression a lot (macro-F1: 0.339 → 0.822) but didn't help DistilBERT (0.945 → 0.934).**
